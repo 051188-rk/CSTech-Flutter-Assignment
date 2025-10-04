@@ -1,6 +1,6 @@
-# Get Calley - Flutter Mobile Application
+# CSTech - Flutter Mobile Application Assignment
 
-A modern Flutter application designed based on the provided Figma designs, implementing the Get Calley app with REST API integration.
+A modern Flutter application designed based on the provided Figma designs, with REST API integration.
 
 ## 📱 Project Structure
 
